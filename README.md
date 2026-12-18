@@ -46,7 +46,9 @@ cd infra
 Copy-Item .env.example .env
 ```
 
-Abre `.env` y pon la ruta de la llave en `FIREBASE_ADMIN_JSON`, con `/` en lugar de `\`. Después:
+Abre `.env` y pon la ruta de la llave en `FIREBASE_ADMIN_JSON`, con `/` en lugar de `\`.
+
+Pon también `VITE_FIREBASE_API_KEY`, que está en Firebase, en *Configuración del proyecto* → *Tus apps*. Es la configuración pública de la app web: sin ella el frontend carga, pero no se puede iniciar sesión. Después:
 
 ```powershell
 docker compose up --build
